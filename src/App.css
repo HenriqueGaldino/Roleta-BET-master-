@@ -1,0 +1,53 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: auto; /* Alterado de 80vh para auto para se ajustar ao conteúdo */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+.header-text {
+  padding: 10px 20px; /* Padding vertical diminuído de 20px para 10px */
+  background-color: #1f2327;
+  text-align: center;
+  color: #FFD700;
+  border-bottom: 2px solid #FFD700;
+  flex-shrink: 0;
+  width: 100%; /* Garante que o header ocupe a largura total */
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 1.5rem; /* Opcional: Diminuir o tamanho da fonte do título */
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
